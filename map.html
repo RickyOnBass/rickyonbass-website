@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Follow RickyOnBass across cities, stages and musical engagements.">
+    <meta name="theme-color" content="#080808">
+
+    <title>On the Road | RickyOnBass</title>
+
+    <link rel="icon" href="assets/logos/ricky-logo.jpg">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            defer></script>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/tour-map.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <img src="assets/logos/ricky-logo.jpg"
+                     alt="RickyOnBass">
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-controls="navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="navigation" class="navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="tour.html">Tour</a>
+                <a href="map.html" class="active"
+                   aria-current="page">Map</a>
+                <a href="media.html">Media</a>
+                <a href="inquire.html" class="nav-inquire">
+                    Inquire
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="map-page">
+
+        <section class="map-intro">
+
+            <p class="eyebrow">The Musical Journey</p>
+
+            <h1 class="section-title">
+                ON THE <span>ROAD.</span>
+            </h1>
+
+            <p class="tour-description">
+                One musician. Many stages.
+                Explore the cities and musical engagements
+                along my journey.
+            </p>
+
+        </section>
+
+        <section class="tour-stats map-stats"
+                 aria-label="Map statistics">
+
+            <div class="tour-stat">
+                <strong id="map-stat-shows">—</strong>
+                <span>Engagements</span>
+            </div>
+
+            <div class="tour-stat">
+                <strong id="map-stat-cities">—</strong>
+                <span>Cities</span>
+            </div>
+
+            <div class="tour-stat">
+                <strong id="map-stat-states">—</strong>
+                <span>States</span>
+            </div>
+
+            <div class="tour-stat">
+                <strong id="map-stat-countries">—</strong>
+                <span>Countries</span>
+            </div>
+
+            <div class="tour-stat">
+                <strong id="map-stat-artists">—</strong>
+                <span>Acts</span>
+            </div>
+
+        </section>
+
+        <section class="map-content">
+
+            <div class="map-toolbar">
+
+                <div class="tour-filter">
+                    <label for="map-artist-filter">Artist</label>
+                    <select id="map-artist-filter">
+                        <option value="">All Artists</option>
+                    </select>
+                </div>
+
+                <div class="tour-filter">
+                    <label for="map-year-filter">Year</label>
+                    <select id="map-year-filter">
+                        <option value="">All Years</option>
+                    </select>
+                </div>
+
+                <div class="tour-filter">
+                    <label for="map-mode">View</label>
+                    <select id="map-mode">
+                        <option value="all">All Engagements</option>
+                        <option value="upcoming">Upcoming</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="map-frame">
+
+                <div id="tour-map"
+                     aria-label="Interactive performance location map">
+                </div>
+
+                <div class="map-legend">
+                    <span>
+                        <i class="legend-dot gold"></i>
+                        Active destination
+                    </span>
+
+                    <span>
+                        <i class="legend-dot cyan"></i>
+                        Scheduled
+                    </span>
+
+                    <span>
+                        <i class="legend-dot white"></i>
+                        Completed
+                    </span>
+                </div>
+
+            </div>
+
+            <p id="map-message"
+               class="map-message"
+               role="status">
+                Loading tour journey...
+            </p>
+
+            <div class="journey-player">
+
+                <div class="journey-label">
+                    <span class="live-dot"></span>
+                    Featured Destination
+                </div>
+
+                <div class="journey-performance">
+
+                    <div class="journey-date">
+                        <strong id="journey-day">—</strong>
+                        <span id="journey-month">—</span>
+                        <span id="journey-year">—</span>
+                    </div>
+
+                    <div class="journey-details"
+                         aria-live="polite">
+
+                        <p id="journey-artist"
+                           class="performance-artist">—</p>
+
+                        <h2 id="journey-event">—</h2>
+
+                        <p id="journey-venue">—</p>
+
+                        <p id="journey-location">—</p>
+
+                        <p id="journey-role"
+                           class="journey-role">—</p>
+
+                        <p id="journey-status"
+                           class="journey-status">—</p>
+
+                    </div>
+
+                </div>
+
+                <div class="journey-progress">
+                    <div id="journey-progress-bar"></div>
+                </div>
+
+                <div class="journey-controls">
+
+                    <span id="journey-counter">00 / 00</span>
+
+                    <div class="playback-buttons">
+
+                        <button id="journey-prev"
+                                aria-label="Previous destination"
+                                disabled>
+                            &#10094;
+                        </button>
+
+                        <button id="journey-play"
+                                aria-label="Play journey"
+                                disabled>
+                            &#9654;
+                        </button>
+
+                        <button id="journey-next"
+                                aria-label="Next destination"
+                                disabled>
+                            &#10095;
+                        </button>
+
+                        <button id="journey-overview"
+                                aria-label="Show all destinations"
+                                disabled>
+                            All
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="map-disclaimer">
+                Routes illustrate the chronological sequence
+                of engagements, not actual travel paths.
+                Locations may represent city centers.
+            </p>
+
+            <a href="tour.html" class="button button-outline">
+                View Full Tour Schedule
+            </a>
+
+        </section>
+
+        <section class="section booking">
+
+            <p class="eyebrow">Let's Work Together</p>
+
+            <h2 class="section-title">
+                NEXT <span>DESTINATION.</span>
+            </h2>
+
+            <p>
+                Available for touring, recording,
+                worship and professional engagements.
+            </p>
+
+            <a href="inquire.html" class="button button-gold">
+                Booking Inquiries
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> RickyOnBass.</p>
+        <p>Touring. Studio. Worship.</p>
+    </footer>
+
+</body>
+</html>

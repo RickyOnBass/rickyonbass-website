@@ -1,0 +1,49 @@
+
+{
+    "homeBase": {
+        "city": "Irving",
+        "state": "Texas",
+        "country": "USA",
+        "latitude": 32.8140,
+        "longitude": -96.9489
+    },
+    "defaultTravelMode": "fly",
+    "returnHomeByDefault": true,
+"drivingCities": [
+    "Addison",
+    "Allen",
+    "Arlington",
+    "Bedford",
+    "Carrollton",
+    "Dallas",
+    "Denton",
+    "Euless",
+    "Fort Worth",
+    "Frisco",
+    "Garland",
+    "Grand Prairie",
+    "Grapevine",
+    "Irving",
+    "Las Colinas",
+    "Lewisville",
+    "McKinney",
+    "Mesquite",
+    "Plano",
+    "Richardson",
+    "Southlake"
+],
+    "drivingState": "Texas",
+    "drivingCountry": "USA",
+    "animation": {
+        "driveDuration": 4500,
+        "flightDuration": 3500,
+        "destinationPause": 3500,
+        "homePause": 1500
+    },
+    "zoom": {
+        "local": 12,
+        "regional": 8,
+        "national": 4,
+        "international": 3
+    }
+}

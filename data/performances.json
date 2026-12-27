@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "ROB-52b58ce8ce5abb95",
+    "date": "2027-01-15",
+    "artist": "Aura Band",
+    "event": "Tabu Jazz",
+    "venue": "Tabu Bacari Noona",
+    "city": "Dallas",
+    "state": "Texas",
+    "country": "USA",
+    "type": "Private Event",
+    "role": "Bassist",
+    "status": "scheduled",
+    "eventUrl": "",
+    "latitude": 32.7767,
+    "longitude": -96.797
+  },
+  {
+    "id": "ROB-2227bed5232f1008",
+    "date": "2027-01-23",
+    "artist": "Sally Renee",
+    "event": "NAMM",
+    "venue": "Anaheim Convention Center",
+    "city": "Anaheim",
+    "state": "California",
+    "country": "USA",
+    "type": "Touring",
+    "role": "Playback Engineer",
+    "status": "scheduled",
+    "eventUrl": "",
+    "latitude": 33.8366,
+    "longitude": -117.9143
+  }
+]

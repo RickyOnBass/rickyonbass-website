@@ -1,2 +1,4 @@
 
 __pycache__/
+data/.route-cache.json
+data/.geocode-cache.json

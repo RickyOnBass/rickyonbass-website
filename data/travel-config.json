@@ -35,10 +35,19 @@
     "drivingState": "Texas",
     "drivingCountry": "USA",
     "animation": {
-        "driveDuration": 4500,
+        "driveDuration": 6000,
         "flightDuration": 3500,
         "destinationPause": 3500,
-        "homePause": 1500
+        "homePause": 1500,
+        "routeSimplificationToleranceMeters": 24,
+        "headingLookAheadMeters": 60,
+        "headingSmoothingTimeMs": 180
+    },
+    "routing": {
+        "baseUrl": "https://router.project-osrm.org",
+        "profile": "driving",
+        "timeoutSeconds": 15,
+        "cacheFile": "data/.route-cache.json"
     },
     "zoom": {
         "local": 12,

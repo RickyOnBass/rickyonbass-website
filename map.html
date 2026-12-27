@@ -20,6 +20,7 @@
             defer></script>
 
     <script src="js/main.js" defer></script>
+    <script src="js/travel-geometry.js" defer></script>
     <script src="js/tour-map.js" defer></script>
 </head>
 
@@ -155,6 +156,21 @@
                         <i class="legend-dot white"></i>
                         Completed
                     </span>
+
+                    <span>
+                        <i class="legend-line drive"></i>
+                        Driving route
+                    </span>
+
+                    <span>
+                        <i class="legend-line flight"></i>
+                        Flight
+                    </span>
+
+                    <span>
+                        <i class="legend-home"></i>
+                        Home Base
+                    </span>
                 </div>
 
             </div>
@@ -170,6 +186,8 @@
                 <div class="journey-label">
                     <span class="live-dot"></span>
                     Featured Destination
+                    <span id="journey-mode"
+                          class="journey-mode-indicator">—</span>
                 </div>
 
                 <div class="journey-performance">
@@ -243,9 +261,9 @@
             </div>
 
             <p class="map-disclaimer">
-                Routes illustrate the chronological sequence
-                of engagements, not actual travel paths.
-                Locations may represent city centers.
+                Driving routes use road geometry from the configured
+                routing service. Flight paths are illustrative direct
+                paths. Markers use city-center coordinates.
             </p>
 
             <a href="tour.html" class="button button-outline">

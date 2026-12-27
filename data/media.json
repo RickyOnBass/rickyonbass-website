@@ -1,0 +1,205 @@
+{
+  "socialLinks": {
+    "instagram": {
+      "handle": "@RickyOnBass",
+      "url": "https://www.instagram.com/rickyonbass/"
+    },
+    "youtube": null,
+    "facebook": null,
+    "spotify": null,
+    "appleMusic": null
+  },
+  "featuredVideo": null,
+  "videos": [],
+  "recordings": [
+    {
+      "album": "Declarations",
+      "artist": "Calvary Worship",
+      "role": "Production and Playback Engineer",
+      "featuredSong": {
+        "title": "Accepted",
+        "artist": "Israel Houghton"
+      },
+      "artwork": null,
+      "listeningLinks": []
+    }
+  ],
+  "photos": [
+    {
+      "id": "P01",
+      "src": "assets/images/media/A1122D72-362A-4C33-BEA6-D8385DF41B90_1_105_c.webp",
+      "title": "Blue-lit full-body performance",
+      "category": "Live",
+      "alt": "Full-body bass performance beneath blue stage lights",
+      "order": 1,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "P02",
+      "src": "assets/images/media/4093C160-B765-4D6F-AB6F-1F915C4C1438_1_105_c.webp",
+      "title": "Outdoor performance in sunlight",
+      "category": "Touring",
+      "alt": "Smiling bass performance outdoors in warm sunlight",
+      "order": 2,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "P03",
+      "src": "assets/images/media/E2B525A2-F4D6-4873-93EB-CEA73B5EAB00_1_105_c.webp",
+      "title": "Black-and-white worship performance",
+      "category": "Worship",
+      "alt": "Black-and-white worship performance with bass guitar",
+      "order": 3,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 28%"
+    },
+    {
+      "id": "P05",
+      "src": "assets/images/media/5BE75210-16C0-4EF4-995A-306C4713E7F5_1_102_o.webp",
+      "title": "Dramatic red-lit bass performance",
+      "category": "Touring",
+      "alt": "Dramatic close-up bass performance under red stage lights",
+      "order": 4,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 38%"
+    },
+    {
+      "id": "P06",
+      "src": "assets/images/media/88C4858D-6659-414D-8158-AEC172B9CFA0_1_105_c.webp",
+      "title": "Red and cyan triple portrait",
+      "category": "Portraits",
+      "alt": "Three red, natural-color, and cyan portraits with bass guitars",
+      "order": 5,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 28%"
+    },
+    {
+      "id": "P07",
+      "src": "assets/images/media/695E150B-5F7A-43DC-9A15-F2078112F7F3_1_105_c.webp",
+      "title": "Formal gray-background portrait",
+      "category": "Portraits",
+      "alt": "Formal portrait in a dark suit holding a bass against a gray background",
+      "order": 6,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 24%"
+    },
+    {
+      "id": "P09",
+      "src": "assets/images/media/58F6DBCE-FF51-49AB-A71E-C176FAC0F7E6_1_105_c.webp",
+      "title": "Seated formal bass portrait",
+      "category": "Portraits",
+      "alt": "Seated formal portrait playing a bass guitar",
+      "order": 7,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 42%"
+    },
+    {
+      "id": "P10",
+      "src": "assets/images/media/EBDA3B24-8CE0-4D0B-9ADA-0072AA234A99_1_105_c.webp",
+      "title": "Performance under spotlights",
+      "category": "Live",
+      "alt": "Bass performance beneath bright stage spotlights",
+      "order": 8,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 35%"
+    },
+    {
+      "id": "P12",
+      "src": "assets/images/media/7AB233F6-13FF-4E6E-9A9E-8AD01CB8938D_1_105_c.webp",
+      "title": "Bass performance collage",
+      "category": "Behind the Scenes",
+      "alt": "Four-panel collage of bass performance and close-up details",
+      "order": 9,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "P14",
+      "src": "assets/images/media/D88561D6-8F5D-416A-9293-C0BE739D3BDB_1_105_c.webp",
+      "title": "Dark stage with microphone",
+      "category": "Live",
+      "alt": "Bass performance beside a microphone on a dark stage",
+      "order": 10,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 53%"
+    },
+    {
+      "id": "P16",
+      "src": "assets/images/media/E58CE981-8F58-4FDF-9523-0D9AD79E4074_1_105_c.webp",
+      "title": "Dramatic blue-lit performance",
+      "category": "Live",
+      "alt": "Dramatic bass performance in blue stage light",
+      "order": 11,
+      "desktopSpan": 2,
+      "mobileSpan": 2,
+      "objectPosition": "50% 48%"
+    },
+    {
+      "id": "P04",
+      "src": "assets/images/media/B8966093-F347-484F-BAFE-DD329306C08A_1_105_c.webp",
+      "title": "Purple-lit smiling performance",
+      "category": "Touring",
+      "alt": "Smiling bass performance in purple stage light",
+      "order": 12,
+      "desktopSpan": 2,
+      "mobileSpan": 2,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "P11",
+      "src": "assets/images/media/726C5C3F-9747-4BEE-A903-01540A5047BA_1_102_o.webp",
+      "title": "Red and magenta performance",
+      "category": "Live",
+      "alt": "Bass performance under red and magenta stage lights",
+      "order": 13,
+      "desktopSpan": 2,
+      "mobileSpan": 2,
+      "objectPosition": "50% 48%"
+    },
+    {
+      "id": "P13",
+      "src": "assets/images/media/A8EE17EC-7312-4A47-880E-9A9A2DEF8082.webp",
+      "title": "Black-and-white formal performance",
+      "category": "Live",
+      "alt": "Black-and-white formal performance with a bass guitar",
+      "order": 14,
+      "desktopSpan": 2,
+      "mobileSpan": 2,
+      "objectPosition": "50% 48%"
+    },
+    {
+      "id": "P15",
+      "src": "assets/images/media/E8F85468-7D52-45E7-9983-573042E060FE_1_105_c.webp",
+      "title": "Smiling bass performance",
+      "category": "Live",
+      "alt": "Smiling bassist performing with a bass guitar",
+      "order": 15,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "P08",
+      "src": "assets/images/media/0035CEA1-DB94-4D6F-9F50-0B9C96688134_1_102_o.webp",
+      "title": "Formal white-background portrait",
+      "category": "Portraits",
+      "alt": "Formal portrait holding a bass against a white background",
+      "order": 16,
+      "desktopSpan": 1,
+      "mobileSpan": 1,
+      "objectPosition": "50% 22%"
+    }
+  ]
+}

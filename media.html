@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Editorial photographs, live performances and selected recording credits from RickyOnBass.">
+    <meta name="theme-color" content="#080808">
+
+    <title>Media | RickyOnBass</title>
+
+    <link rel="icon" href="assets/logos/ricky-logo.jpg">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/media.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <img src="assets/logos/ricky-logo.jpg" alt="RickyOnBass">
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-controls="navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="navigation" class="navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="tour.html">Tour</a>
+                <a href="map.html">Map</a>
+                <a href="media.html" class="active" aria-current="page">Media</a>
+                <a href="inquire.html" class="nav-inquire">Inquire</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="media-page">
+
+        <section class="media-intro">
+            <p class="eyebrow">CAPTURED MOMENTS</p>
+            <h1 class="media-title">BEHIND THE <span>BASS.</span></h1>
+            <p class="media-intro-copy">
+                On stage. In the studio. On the road.
+            </p>
+        </section>
+
+        <p id="media-error"
+           class="media-message media-error"
+           role="alert"
+           hidden>
+            The media portfolio could not be loaded. Please try again later.
+        </p>
+
+        <p id="media-notice"
+           class="media-message"
+           role="status"
+           aria-live="polite"
+           hidden></p>
+
+        <section id="photo-gallery"
+                 class="media-section media-gallery-section"
+                 aria-label="Photograph gallery"
+                 hidden>
+            <div id="photo-gallery-filters"
+                 class="media-gallery-filters"
+                 role="group"
+                 aria-label="Filter photographs by category"></div>
+            <div id="photo-gallery-grid"
+                 class="media-gallery-grid"
+                 data-filtered="false"></div>
+        </section>
+
+        <section id="featured-video"
+                 class="media-section media-featured"
+                 aria-labelledby="featured-video-title"
+                 hidden>
+            <p class="eyebrow">FEATURED PERFORMANCE</p>
+            <h2 id="featured-video-title" class="media-section-title">
+                IN THE <span>MOMENT.</span>
+            </h2>
+            <div id="featured-video-content"></div>
+        </section>
+
+        <section id="performance-videos"
+                 class="media-section"
+                 aria-labelledby="performance-videos-title"
+                 hidden>
+            <p class="eyebrow">ON STAGE &amp; BEHIND THE SCENES</p>
+            <h2 id="performance-videos-title" class="media-section-title">
+                PERFORMANCE <span>VIDEOS.</span>
+            </h2>
+            <div id="video-categories"></div>
+        </section>
+
+        <section id="instagram-section"
+                 class="media-section media-instagram"
+                 aria-labelledby="instagram-title"
+                 hidden>
+            <p class="eyebrow">BEHIND THE BASS</p>
+            <h2 id="instagram-title" class="media-section-title">
+                LIFE ON THE <span>ROAD.</span>
+            </h2>
+            <div id="instagram-profile"></div>
+        </section>
+
+        <section id="recordings-section"
+                 class="media-section"
+                 aria-labelledby="recordings-title"
+                 hidden>
+            <p class="eyebrow">SELECTED CREDITS</p>
+            <h2 id="recordings-title" class="media-section-title">
+                ON THE <span>RECORD.</span>
+            </h2>
+            <div id="recordings-list" class="media-grid"></div>
+        </section>
+
+        <section class="media-booking">
+            <p class="eyebrow">AVAILABLE FOR THE NEXT SESSION</p>
+            <h2 class="media-section-title">LET'S MAKE <span>MUSIC.</span></h2>
+            <a href="inquire.html" class="button button-gold">Get in touch</a>
+        </section>
+
+    </main>
+
+    <dialog id="photo-dialog"
+            class="media-photo-dialog"
+            aria-labelledby="photo-dialog-caption">
+        <button id="photo-dialog-close"
+                class="media-dialog-close"
+                type="button"
+                aria-label="Close enlarged photo">
+            <span aria-hidden="true">&times;</span>
+        </button>
+        <button id="photo-dialog-previous"
+                class="media-dialog-navigation media-dialog-previous"
+                type="button"
+                aria-label="Previous photograph">
+            <span aria-hidden="true">&larr;</span>
+        </button>
+        <img id="photo-dialog-image" alt="">
+        <div class="media-dialog-details">
+            <p id="photo-dialog-caption"></p>
+            <p id="photo-dialog-counter" aria-live="polite"></p>
+        </div>
+        <button id="photo-dialog-next"
+                class="media-dialog-navigation media-dialog-next"
+                type="button"
+                aria-label="Next photograph">
+            <span aria-hidden="true">&rarr;</span>
+        </button>
+    </dialog>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> RickyOnBass.</p>
+        <p>Touring. Studio. Worship.</p>
+    </footer>
+
+</body>
+</html>

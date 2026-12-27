@@ -1,5 +1,23 @@
 [
   {
+    "id": "ROB-62b682872faaade2",
+    "date": "2027-01-13",
+    "artist": "Party Band",
+    "event": "",
+    "venue": "The 800° Lounge",
+    "city": "Charlotte",
+    "state": "North Carolina",
+    "country": "USA",
+    "type": "Private Event",
+    "role": "Bassist",
+    "status": "scheduled",
+    "eventUrl": "",
+    "latitude": 35.2272086,
+    "longitude": -80.8430827,
+    "travelMode": "",
+    "tourId": ""
+  },
+  {
     "id": "ROB-52b58ce8ce5abb95",
     "date": "2027-01-15",
     "artist": "Aura Band",
@@ -13,7 +31,9 @@
     "status": "scheduled",
     "eventUrl": "",
     "latitude": 32.7767,
-    "longitude": -96.797
+    "longitude": -96.797,
+    "travelMode": "",
+    "tourId": ""
   },
   {
     "id": "ROB-2227bed5232f1008",
@@ -29,6 +49,26 @@
     "status": "scheduled",
     "eventUrl": "",
     "latitude": 33.8366,
-    "longitude": -117.9143
+    "longitude": -117.9143,
+    "travelMode": "",
+    "tourId": ""
+  },
+  {
+    "id": "ROB-740b3a7a7fb62bf2",
+    "date": "2027-07-04",
+    "artist": "Coffey Anderson",
+    "event": "4th of July",
+    "venue": "Levy Event Plaza",
+    "city": "Las Colinas",
+    "state": "Texas",
+    "country": "USA",
+    "type": "Festival",
+    "role": "Bassist",
+    "status": "scheduled",
+    "eventUrl": "",
+    "latitude": 32.8906896,
+    "longitude": -96.9618794,
+    "travelMode": "",
+    "tourId": ""
   }
 ]

@@ -38,7 +38,7 @@ def export(source):
             if ident in ids: raise ValueError('Duplicate performance ID or record')
             url=clean(r['Event URL'])
             if url and (urlparse(url).scheme not in ('http','https') or not urlparse(url).netloc): raise ValueError('Invalid event URL')
-            ids.add(ident); result.append(dict(id=ident,date=day,**fields,status=status,eventUrl=url,latitude=point[0],longitude=point[1]))
+            ids.add(ident); result.append(dict(id=ident,date=day,**fields,status=status,eventUrl=url,latitude=point[0],longitude=point[1],travelMode=clean(r.get('Travel Mode')),tourId=clean(r.get('Tour ID'))))
         except (ValueError,TypeError,KeyError) as e: errors.append(f'Row {i}: {e}')
     if errors: raise ValueError('\n'.join(errors))
     return sorted(result,key=lambda r:(r['date'],r['id']))
